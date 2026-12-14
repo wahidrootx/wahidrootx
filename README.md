@@ -1,16 +1,16 @@
-## Hi there 👋
+# Md Wahiduzzaman
 
-<!--
-**wahidrootx/wahidrootx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior SEO Analyst at Everyday Media Group** · Bangladesh
 
-Here are some ideas to get you started:
+I have worked in search for more than 15 years. My focus is semantic SEO: helping sites earn lasting visibility by covering a topic completely and making their meaning clear to search engines, rather than chasing individual keywords.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of expertise
+
+- **Semantic SEO**: topical maps, content briefs, and content networks built around search intent
+- **Topical authority**: applying the Koray Framework to plan and structure full-topic coverage
+- **Entity-based optimization**: aligning content with the entities and relationships search engines understand
+- **Technical SEO**: crawling, indexing, site architecture, and internal linking
+
+## Links
+
+- Website: [ribbora.com](https://ribbora.com/)
