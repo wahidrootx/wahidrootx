@@ -1,6 +1,6 @@
 # Md Wahiduzzaman
 
-**Senior SEO Analyst at Everyday Media Group** · Bangladesh
+**SEO Analyst at Everyday Media Group** · Bangladesh
 
 I have worked in search for more than 15 years. My focus is semantic SEO: helping sites earn lasting visibility by covering a topic completely and making their meaning clear to search engines, rather than chasing individual keywords.
 
